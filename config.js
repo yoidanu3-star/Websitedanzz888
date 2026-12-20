@@ -1,0 +1,1 @@
+window.ELAINA_API_BASE = 'https://YOUR-BACKEND-DOMAIN';
