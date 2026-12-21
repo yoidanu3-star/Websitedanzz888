@@ -10,8 +10,8 @@ const app = express();
 app.use(express.json());
 
 const ALLOWED_ORIGINS = new Set([
-  "https://websitedanzz888.vercel.app",
-  "https://websitedanzz888.vercel.app",
+  "https://www.freevid.in",
+  "https://freevid.in",
   "http://localhost:3000",
 ]);
 
